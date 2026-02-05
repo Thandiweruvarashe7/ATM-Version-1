@@ -1,0 +1,8 @@
+{
+  "paper":98,
+  "ink":98,
+  "users":[
+    {"account":"1002", "pin":"5678", "balance":1000.0},
+    {"account":"1001", "pin":"1234", "balance":200.0}
+  ]
+}
